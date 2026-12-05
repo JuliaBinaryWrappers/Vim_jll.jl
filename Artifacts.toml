@@ -1,160 +1,160 @@
 [[Vim]]
 arch = "i686"
-git-tree-sha1 = "0ce80e27e7b5063cda11b088c9a07daaf06fba2d"
+git-tree-sha1 = "670f368ae27a336ab5e4a4a7416397c24928d2f8"
 os = "windows"
 
     [[Vim.download]]
-    sha256 = "c8bd0f89ab06e5ba3056c0cb846b96d92acfbf6b26ebfa7b4f6a5ca17a704c11"
-    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.1.0+0/Vim.v9.1.0.i686-w64-mingw32.tar.gz"
+    sha256 = "687809fb6b13a0b1b5fda716ce353aa6ff2bf42089d19a957f7fa482bfe4b115"
+    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.i686-w64-mingw32.tar.gz"
 [[Vim]]
 arch = "x86_64"
-git-tree-sha1 = "ee137ae1e6ad5858d5665cea977adb162574e8e1"
+git-tree-sha1 = "05cd0e25b6a9f4bfe22e8ebd9880ea392cc746ba"
 os = "windows"
 
     [[Vim.download]]
-    sha256 = "82e158638579b72fce811fe40f83c0c3caa0d21d6e4164138323f568c32d8c5b"
-    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.1.0+0/Vim.v9.1.0.x86_64-w64-mingw32.tar.gz"
+    sha256 = "dd43539d34db3ff20ec420f8f870d7f798f996b373a58e60055a4af9b9df6f66"
+    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.x86_64-w64-mingw32.tar.gz"
 [[Vim]]
 arch = "aarch64"
-git-tree-sha1 = "ae384cef5fc9ed70ef29a5d0a87b6088beb1448f"
+git-tree-sha1 = "c4acfa1f96925d06d1fa94afe5f1dab42f0761b0"
 os = "macos"
 
     [[Vim.download]]
-    sha256 = "b3e2bb42c166c33f47eacc9844266d78ca873181d0b6c05e078d4d082a63f283"
-    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.1.0+0/Vim.v9.1.0.aarch64-apple-darwin.tar.gz"
+    sha256 = "754f49ffd4edd7c950b7ff0005f3ae9a3ddb981089a5b6ad62e3bb3f540e3103"
+    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.aarch64-apple-darwin.tar.gz"
 [[Vim]]
 arch = "aarch64"
-git-tree-sha1 = "5105eaaa805b13c612166de9d123de7c2c2f6549"
+git-tree-sha1 = "4084d1dcae330d863fbb73305f458eca6141d485"
 libc = "glibc"
 os = "linux"
 
     [[Vim.download]]
-    sha256 = "627d10294073628b25a4218dfd3c4a88ebe6be3ecb3d02879580ea75f7f3187d"
-    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.1.0+0/Vim.v9.1.0.aarch64-linux-gnu.tar.gz"
+    sha256 = "9f7f57c33ec585fd55f367efa33209464055e32d2ff023fc497e449b8cc0d45e"
+    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.aarch64-linux-gnu.tar.gz"
 [[Vim]]
 arch = "aarch64"
-git-tree-sha1 = "3290740f8fd591056aeb80a1fa9cffd6513428ca"
+git-tree-sha1 = "7ff4f646a6c136d189a41acd79a9954245b43d98"
 libc = "musl"
 os = "linux"
 
     [[Vim.download]]
-    sha256 = "4d14dc762dc9ba95251da313c18970c2e95fee7ddab39b86093827e3af061fe5"
-    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.1.0+0/Vim.v9.1.0.aarch64-linux-musl.tar.gz"
+    sha256 = "3f04e7c98680595268b98d6779849096fe11514d559631607e8bedb5bcd12f44"
+    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.aarch64-linux-musl.tar.gz"
 [[Vim]]
 arch = "aarch64"
-git-tree-sha1 = "b5e523ee6a9abb57f72b8f9f30c2393f8ca4d9eb"
+git-tree-sha1 = "a1fa04bf7381a3ed2dea3492ce3ae321f3972192"
 os = "freebsd"
 
     [[Vim.download]]
-    sha256 = "4d08abfc40d6b91a06ff445c0a2e6442486f021b67addb02e7d6f3131b6c24dc"
-    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.1.0+0/Vim.v9.1.0.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "5d4181d462d982aebf3f429613fd33c72b8c9a8ea7cae9e027d88d4a9eb0a530"
+    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.aarch64-unknown-freebsd.tar.gz"
 [[Vim]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "c631e4dd40e2d227b549c3ddd317dc772c8985d0"
+git-tree-sha1 = "0a89eb484dafa894a67e4cfd5f1c38a29a69e8e6"
 libc = "glibc"
 os = "linux"
 
     [[Vim.download]]
-    sha256 = "dcfefdd43f08a5630e83068af81cc90a445f9d635d08d0ffeb23ae3fc14ff020"
-    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.1.0+0/Vim.v9.1.0.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "763fc6cb54cd7c3b1a50cb47992e19479e5cf3b9334506f2b145f7f64682b7ad"
+    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.armv6l-linux-gnueabihf.tar.gz"
 [[Vim]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "84cbcb43914ff898b73ab7db3d9c4a58c907e0ab"
+git-tree-sha1 = "283c6019c719299b0b59173083f4c383219c20aa"
 libc = "musl"
 os = "linux"
 
     [[Vim.download]]
-    sha256 = "9642763bb35f22587ee653b54d250ae07765efc8991456d2c11291a13dc47e40"
-    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.1.0+0/Vim.v9.1.0.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "29128992d9ef7732b67f910a4713db341a2a24ef6bc24bb8247fef49870003c3"
+    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.armv6l-linux-musleabihf.tar.gz"
 [[Vim]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "b6a2acfdf9d079b0a46855ab7e1a6db92f252f6c"
+git-tree-sha1 = "0a5348ed1bad4dc52e5a1f807a273da32815a320"
 libc = "glibc"
 os = "linux"
 
     [[Vim.download]]
-    sha256 = "b852cadfb38eeb4b1a9cc6a6ed9ca47ed2dba885178dea31e7aa001893266cd0"
-    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.1.0+0/Vim.v9.1.0.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "7b4d0c12e5bfcaa24a14673368056f0c7ca6415d87753135b6fef52167dd3808"
+    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.armv7l-linux-gnueabihf.tar.gz"
 [[Vim]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "f444887a9a59963d921a87f4686b945be4f48a17"
+git-tree-sha1 = "c4839c2f4e62e25c2a731b5184a9a90fafda3052"
 libc = "musl"
 os = "linux"
 
     [[Vim.download]]
-    sha256 = "8d5d7c27b8c28e009e57179dd8e9b71a3e7e530c9eb1d012306163f5faecc757"
-    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.1.0+0/Vim.v9.1.0.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "ed37dc8c403a9efe7792173e3630f50853f076315381953e4d09230b74c79912"
+    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.armv7l-linux-musleabihf.tar.gz"
 [[Vim]]
 arch = "i686"
-git-tree-sha1 = "ed6c2071e2776d1eae974ee9b9735df761c33b80"
+git-tree-sha1 = "c0ee798a5176ad13d9f2550736f96fb4020b8855"
 libc = "glibc"
 os = "linux"
 
     [[Vim.download]]
-    sha256 = "9c65e2d05b3a35b1b9e53723528586c831bc5a5e85d81c9bebf93cfabce96210"
-    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.1.0+0/Vim.v9.1.0.i686-linux-gnu.tar.gz"
+    sha256 = "8a83b9abafa9bad8401a26d0b6f9a81666e77468d846600b97c27e134db809cf"
+    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.i686-linux-gnu.tar.gz"
 [[Vim]]
 arch = "i686"
-git-tree-sha1 = "5de128e4cec930351b497c3566ed9d069c808605"
+git-tree-sha1 = "772b45e340a87e5460e2ae0f494c7e49b85757e8"
 libc = "musl"
 os = "linux"
 
     [[Vim.download]]
-    sha256 = "ff59737e0add2e4d472ba9d5d660d1e4ae301d86905645f4de1a56724dfd3bd3"
-    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.1.0+0/Vim.v9.1.0.i686-linux-musl.tar.gz"
+    sha256 = "7fc8e881c6c5dfe9240eea4cdd44d9dbc230655033a0bc4a408d04124f17a789"
+    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.i686-linux-musl.tar.gz"
 [[Vim]]
 arch = "powerpc64le"
-git-tree-sha1 = "929bded48e763d5ecffadf71beaf77c643b5c775"
+git-tree-sha1 = "cbc20c2054d9f507542949072d92d941a11ee05f"
 libc = "glibc"
 os = "linux"
 
     [[Vim.download]]
-    sha256 = "89d667a68e47b289d16d77994302f2ed545ce7a5127c2ceb6dfdafe58ec247dd"
-    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.1.0+0/Vim.v9.1.0.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "b46973465cce9e21a08e5c15fcae8053b37304c07bfefda8e3e59146d055179a"
+    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.powerpc64le-linux-gnu.tar.gz"
 [[Vim]]
 arch = "riscv64"
-git-tree-sha1 = "333b20115f578e34b79cf78075a385a0e250174c"
+git-tree-sha1 = "81df52ea0a5dcbf26a0d0b0ed347cef4c403c3ba"
 libc = "glibc"
 os = "linux"
 
     [[Vim.download]]
-    sha256 = "3103475a15414a9fb10b2319b3d590f561225da482cabc2bac8e16be858c5436"
-    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.1.0+0/Vim.v9.1.0.riscv64-linux-gnu.tar.gz"
+    sha256 = "4597ea20bc6390e277acd85327c18c5aeed83c3eea543dbba61c719c07244a40"
+    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.riscv64-linux-gnu.tar.gz"
 [[Vim]]
 arch = "x86_64"
-git-tree-sha1 = "5b3a7b9e11f31a0010ceff77e71dacb111504a59"
+git-tree-sha1 = "a2565c89374db35afb3dfb8f6be354a6dad91286"
 os = "macos"
 
     [[Vim.download]]
-    sha256 = "aa2f141b9b7d380ff5f68f99e1e436bd0603e1d14b8e6d2e1dc582f99007e07a"
-    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.1.0+0/Vim.v9.1.0.x86_64-apple-darwin.tar.gz"
+    sha256 = "522b4a18d51ae5524756b554eae117f5184124173f05b9333fccf1bfcd968c51"
+    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.x86_64-apple-darwin.tar.gz"
 [[Vim]]
 arch = "x86_64"
-git-tree-sha1 = "ca59b42cb77b8356ec507f5b0babdd2d6c6de82f"
+git-tree-sha1 = "1ba3334ea54b7a0f111da12035e6d674fcb6fb1b"
 libc = "glibc"
 os = "linux"
 
     [[Vim.download]]
-    sha256 = "cc20dfc7d044cbcb079ceef9bb4bf0e9921260f7cd117963caa6988adf16fd8a"
-    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.1.0+0/Vim.v9.1.0.x86_64-linux-gnu.tar.gz"
+    sha256 = "1163ad0bb2fc567129483a7bfde9dfebc9b859313d9495cb5472d3a99c1b2c4d"
+    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.x86_64-linux-gnu.tar.gz"
 [[Vim]]
 arch = "x86_64"
-git-tree-sha1 = "d06d4711e3076e9b4a72d33d8290f17fe200c7d1"
+git-tree-sha1 = "aa92e5094d5ab57a3c1e9a8029cc20f64d60dde2"
 libc = "musl"
 os = "linux"
 
     [[Vim.download]]
-    sha256 = "7b5606ccb54194e4de2eb13aecb8db553ade83d136f1a6681921e6d49af4b3f5"
-    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.1.0+0/Vim.v9.1.0.x86_64-linux-musl.tar.gz"
+    sha256 = "a18b74667e01d9814f5fceee838b9c69d16f012cb3334b13f5e24acca722259b"
+    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.x86_64-linux-musl.tar.gz"
 [[Vim]]
 arch = "x86_64"
-git-tree-sha1 = "fb342d01c442fdde734b90a6a2dae76fc8d24188"
+git-tree-sha1 = "35c701917e61588ef005ad75998fd2783122b355"
 os = "freebsd"
 
     [[Vim.download]]
-    sha256 = "6287fa2b478af09e114caacbee59f10a805fa5084ef1e8a79b91efc4836ab5ce"
-    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.1.0+0/Vim.v9.1.0.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "3994132bea76b2c275f6702cb7ff669fc47815a33fe2f55c68307d297d5d53f2"
+    url = "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.x86_64-unknown-freebsd.tar.gz"
